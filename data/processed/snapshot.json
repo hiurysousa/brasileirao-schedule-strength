@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-11-29T00:51:19.737671Z",
+  "updated_at": "2026-11-29T16:33:03.294867Z",
   "sources": {
     "standings": "https://site.api.espn.com/apis/v2/sports/soccer/bra.1/standings?season=2026",
     "schedule": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2026&limit=500"
@@ -9,7 +9,7 @@
     "next_games": 5,
     "prior_games": 5
   },
-  "completed_games": 363,
+  "completed_games": 364,
   "scheduled_games": 16,
   "teams": [
     {
@@ -291,19 +291,19 @@
       "name": "Botafogo",
       "abbreviation": "BOT",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
-      "played": 36,
+      "played": 37,
       "points": 43,
-      "overall_rate": 0.3981,
+      "overall_rate": 0.3874,
       "venue": {
         "home": {
-          "played": 18,
+          "played": 19,
           "points": 28,
-          "rate": 0.4924
+          "rate": 0.4696
         },
         "away": {
           "played": 18,
           "points": 15,
-          "rate": 0.3039
+          "rate": 0.3016
         }
       },
       "remaining": 1,
@@ -358,10 +358,10 @@
           "opponent": "Botafogo",
           "opponent_abbreviation": "BOT",
           "location": "casa",
-          "difficulty": 0.3039
+          "difficulty": 0.3016
         }
       ],
-      "sos": 0.4498
+      "sos": 0.4487
     },
     {
       "id": "7632",
@@ -401,10 +401,10 @@
           "opponent": "Bahia",
           "opponent_abbreviation": "BAH",
           "location": "fora",
-          "difficulty": 0.5435
+          "difficulty": 0.5464
         }
       ],
-      "sos": 0.4423
+      "sos": 0.4437
     },
     {
       "id": "3454",
@@ -617,19 +617,19 @@
       "name": "Bahia",
       "abbreviation": "BAH",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
-      "played": 36,
-      "points": 54,
-      "overall_rate": 0.5,
+      "played": 37,
+      "points": 57,
+      "overall_rate": 0.5135,
       "venue": {
         "home": {
           "played": 18,
           "points": 30,
-          "rate": 0.5435
+          "rate": 0.5464
         },
         "away": {
-          "played": 18,
-          "points": 24,
-          "rate": 0.4565
+          "played": 19,
+          "points": 27,
+          "rate": 0.482
         }
       },
       "remaining": 1,
