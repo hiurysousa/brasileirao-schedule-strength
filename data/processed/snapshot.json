@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-02T05:02:57.894102Z",
+  "updated_at": "2026-12-03T09:30:02.107863Z",
   "sources": {
     "standings": "https://site.api.espn.com/apis/v2/sports/soccer/bra.1/standings?season=2026",
     "schedule": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2026&limit=500"
@@ -9,688 +9,488 @@
     "next_games": 5,
     "prior_games": 5
   },
-  "completed_games": 370,
-  "scheduled_games": 10,
+  "completed_games": 380,
+  "scheduled_games": 0,
   "teams": [
     {
-      "id": "9318",
-      "name": "Chapecoense",
-      "abbreviation": "CHA",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9318.png",
-      "played": 37,
-      "points": 24,
-      "overall_rate": 0.2162,
+      "id": "3458",
+      "name": "Athletico Paranaense",
+      "abbreviation": "CAP",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3458.png",
+      "played": 38,
+      "points": 58,
+      "overall_rate": 0.5088,
       "venue": {
         "home": {
           "played": 19,
-          "points": 17,
-          "rate": 0.2812
+          "points": 36,
+          "rate": 0.606
         },
         "away": {
-          "played": 18,
-          "points": 7,
-          "rate": 0.1485
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841341",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "819",
-          "opponent": "Flamengo",
-          "opponent_abbreviation": "FLA",
-          "location": "fora",
-          "difficulty": 0.8108
-        }
-      ],
-      "sos": 0.8108
-    },
-    {
-      "id": "3456",
-      "name": "Coritiba",
-      "abbreviation": "CFC",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3456.png",
-      "played": 37,
-      "points": 46,
-      "overall_rate": 0.4144,
-      "venue": {
-        "home": {
           "played": 19,
-          "points": 24,
-          "rate": 0.4197
-        },
-        "away": {
-          "played": 18,
           "points": 22,
-          "rate": 0.4089
+          "rate": 0.4115
         }
       },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841343",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "2029",
-          "opponent": "Palmeiras",
-          "opponent_abbreviation": "PAL",
-          "location": "fora",
-          "difficulty": 0.7681
-        }
-      ],
-      "sos": 0.7681
-    },
-    {
-      "id": "1936",
-      "name": "Internacional",
-      "abbreviation": "INT",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1936.png",
-      "played": 37,
-      "points": 41,
-      "overall_rate": 0.3694,
-      "venue": {
-        "home": {
-          "played": 19,
-          "points": 26,
-          "rate": 0.4381
-        },
-        "away": {
-          "played": 18,
-          "points": 15,
-          "rate": 0.2977
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841340",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "2022",
-          "opponent": "Cruzeiro",
-          "opponent_abbreviation": "CRU",
-          "location": "fora",
-          "difficulty": 0.6714
-        }
-      ],
-      "sos": 0.6714
-    },
-    {
-      "id": "2026",
-      "name": "São Paulo",
-      "abbreviation": "SAO",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
-      "played": 37,
-      "points": 48,
-      "overall_rate": 0.4324,
-      "venue": {
-        "home": {
-          "played": 19,
-          "points": 37,
-          "rate": 0.604
-        },
-        "away": {
-          "played": 18,
-          "points": 11,
-          "rate": 0.2534
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841338",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "3458",
-          "opponent": "Athletico Paranaense",
-          "opponent_abbreviation": "CAP",
-          "location": "fora",
-          "difficulty": 0.6189
-        }
-      ],
-      "sos": 0.6189
-    },
-    {
-      "id": "3445",
-      "name": "Fluminense",
-      "abbreviation": "FLU",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3445.png",
-      "played": 37,
-      "points": 63,
-      "overall_rate": 0.5676,
-      "venue": {
-        "home": {
-          "played": 19,
-          "points": 42,
-          "rate": 0.7016
-        },
-        "away": {
-          "played": 18,
-          "points": 21,
-          "rate": 0.4277
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841344",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "6079",
-          "opponent": "Red Bull Bragantino",
-          "opponent_abbreviation": "BRA",
-          "location": "fora",
-          "difficulty": 0.5762
-        }
-      ],
-      "sos": 0.5762
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
     },
     {
       "id": "7632",
       "name": "Atlético-MG",
       "abbreviation": "CAM",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
-      "played": 37,
+      "played": 38,
       "points": 52,
-      "overall_rate": 0.4685,
+      "overall_rate": 0.4561,
       "venue": {
         "home": {
           "played": 19,
           "points": 36,
-          "rate": 0.5976
+          "rate": 0.595
         },
         "away": {
-          "played": 18,
+          "played": 19,
           "points": 16,
-          "rate": 0.3337
+          "rate": 0.3173
         }
       },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841339",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "9967",
-          "opponent": "Bahia",
-          "opponent_abbreviation": "BAH",
-          "location": "fora",
-          "difficulty": 0.5464
-        }
-      ],
-      "sos": 0.5464
-    },
-    {
-      "id": "3457",
-      "name": "Vitória",
-      "abbreviation": "VIT",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3457.png",
-      "played": 37,
-      "points": 44,
-      "overall_rate": 0.3964,
-      "venue": {
-        "home": {
-          "played": 19,
-          "points": 35,
-          "rate": 0.5687
-        },
-        "away": {
-          "played": 18,
-          "points": 9,
-          "rate": 0.2166
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841342",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "3454",
-          "opponent": "Vasco da Gama",
-          "opponent_abbreviation": "VAS",
-          "location": "fora",
-          "difficulty": 0.5327
-        }
-      ],
-      "sos": 0.5327
-    },
-    {
-      "id": "9169",
-      "name": "Mirassol",
-      "abbreviation": "MIR",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9169.png",
-      "played": 37,
-      "points": 44,
-      "overall_rate": 0.3964,
-      "venue": {
-        "home": {
-          "played": 19,
-          "points": 31,
-          "rate": 0.5131
-        },
-        "away": {
-          "played": 18,
-          "points": 13,
-          "rate": 0.2746
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841347",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "6273",
-          "opponent": "Grêmio",
-          "opponent_abbreviation": "GRE",
-          "location": "fora",
-          "difficulty": 0.5151
-        }
-      ],
-      "sos": 0.5151
-    },
-    {
-      "id": "6086",
-      "name": "Botafogo",
-      "abbreviation": "BOT",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
-      "played": 37,
-      "points": 43,
-      "overall_rate": 0.3874,
-      "venue": {
-        "home": {
-          "played": 19,
-          "points": 28,
-          "rate": 0.4696
-        },
-        "away": {
-          "played": 18,
-          "points": 15,
-          "rate": 0.3016
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841346",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "2674",
-          "opponent": "Santos",
-          "opponent_abbreviation": "SAN",
-          "location": "fora",
-          "difficulty": 0.4661
-        }
-      ],
-      "sos": 0.4661
-    },
-    {
-      "id": "6079",
-      "name": "Red Bull Bragantino",
-      "abbreviation": "BRA",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6079.png",
-      "played": 37,
-      "points": 50,
-      "overall_rate": 0.4505,
-      "venue": {
-        "home": {
-          "played": 18,
-          "points": 33,
-          "rate": 0.5762
-        },
-        "away": {
-          "played": 19,
-          "points": 17,
-          "rate": 0.33
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841344",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "3445",
-          "opponent": "Fluminense",
-          "opponent_abbreviation": "FLU",
-          "location": "casa",
-          "difficulty": 0.4277
-        }
-      ],
-      "sos": 0.4277
-    },
-    {
-      "id": "2029",
-      "name": "Palmeiras",
-      "abbreviation": "PAL",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
-      "played": 37,
-      "points": 74,
-      "overall_rate": 0.6667,
-      "venue": {
-        "home": {
-          "played": 18,
-          "points": 43,
-          "rate": 0.7681
-        },
-        "away": {
-          "played": 19,
-          "points": 31,
-          "rate": 0.5694
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841343",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "3456",
-          "opponent": "Coritiba",
-          "opponent_abbreviation": "CFC",
-          "location": "casa",
-          "difficulty": 0.4089
-        }
-      ],
-      "sos": 0.4089
-    },
-    {
-      "id": "874",
-      "name": "Corinthians",
-      "abbreviation": "COR",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
-      "played": 37,
-      "points": 44,
-      "overall_rate": 0.3964,
-      "venue": {
-        "home": {
-          "played": 19,
-          "points": 28,
-          "rate": 0.4715
-        },
-        "away": {
-          "played": 18,
-          "points": 16,
-          "rate": 0.3181
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841345",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "4936",
-          "opponent": "Remo",
-          "opponent_abbreviation": "REMO",
-          "location": "fora",
-          "difficulty": 0.3815
-        }
-      ],
-      "sos": 0.3815
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
     },
     {
       "id": "9967",
       "name": "Bahia",
       "abbreviation": "BAH",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
-      "played": 37,
-      "points": 57,
-      "overall_rate": 0.5135,
+      "played": 38,
+      "points": 60,
+      "overall_rate": 0.5263,
       "venue": {
         "home": {
-          "played": 18,
-          "points": 30,
-          "rate": 0.5464
+          "played": 19,
+          "points": 33,
+          "rate": 0.568
         },
         "away": {
           "played": 19,
           "points": 27,
-          "rate": 0.482
+          "rate": 0.4846
         }
       },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841339",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "7632",
-          "opponent": "Atlético-MG",
-          "opponent_abbreviation": "CAM",
-          "location": "casa",
-          "difficulty": 0.3337
-        }
-      ],
-      "sos": 0.3337
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
     },
     {
-      "id": "4936",
-      "name": "Remo",
-      "abbreviation": "REMO",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4936.png",
-      "played": 37,
-      "points": 32,
-      "overall_rate": 0.2883,
+      "id": "6086",
+      "name": "Botafogo",
+      "abbreviation": "BOT",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
+      "played": 38,
+      "points": 43,
+      "overall_rate": 0.3772,
       "venue": {
         "home": {
-          "played": 18,
-          "points": 22,
-          "rate": 0.3815
-        },
-        "away": {
-          "played": 19,
-          "points": 10,
-          "rate": 0.1989
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841345",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "874",
-          "opponent": "Corinthians",
-          "opponent_abbreviation": "COR",
-          "location": "casa",
-          "difficulty": 0.3181
-        }
-      ],
-      "sos": 0.3181
-    },
-    {
-      "id": "2674",
-      "name": "Santos",
-      "abbreviation": "SAN",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2674.png",
-      "played": 37,
-      "points": 53,
-      "overall_rate": 0.4775,
-      "venue": {
-        "home": {
-          "played": 18,
-          "points": 25,
-          "rate": 0.4661
-        },
-        "away": {
           "played": 19,
           "points": 28,
-          "rate": 0.4884
+          "rate": 0.4675
+        },
+        "away": {
+          "played": 19,
+          "points": 15,
+          "rate": 0.2869
         }
       },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841346",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "6086",
-          "opponent": "Botafogo",
-          "opponent_abbreviation": "BOT",
-          "location": "casa",
-          "difficulty": 0.3016
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "9318",
+      "name": "Chapecoense",
+      "abbreviation": "CHA",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9318.png",
+      "played": 38,
+      "points": 25,
+      "overall_rate": 0.2193,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 17,
+          "rate": 0.2818
+        },
+        "away": {
+          "played": 19,
+          "points": 8,
+          "rate": 0.1568
         }
-      ],
-      "sos": 0.3016
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "874",
+      "name": "Corinthians",
+      "abbreviation": "COR",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
+      "played": 38,
+      "points": 47,
+      "overall_rate": 0.4123,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 28,
+          "rate": 0.4748
+        },
+        "away": {
+          "played": 19,
+          "points": 19,
+          "rate": 0.3498
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "3456",
+      "name": "Coritiba",
+      "abbreviation": "CFC",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3456.png",
+      "played": 38,
+      "points": 47,
+      "overall_rate": 0.4123,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 24,
+          "rate": 0.4192
+        },
+        "away": {
+          "played": 19,
+          "points": 23,
+          "rate": 0.4053
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
     },
     {
       "id": "2022",
       "name": "Cruzeiro",
       "abbreviation": "CRU",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2022.png",
-      "played": 37,
-      "points": 69,
-      "overall_rate": 0.6216,
+      "played": 38,
+      "points": 72,
+      "overall_rate": 0.6316,
       "venue": {
         "home": {
-          "played": 18,
-          "points": 37,
-          "rate": 0.6714
+          "played": 19,
+          "points": 40,
+          "rate": 0.6871
         },
         "away": {
           "played": 19,
           "points": 32,
-          "rate": 0.5739
+          "rate": 0.576
         }
       },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841340",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "1936",
-          "opponent": "Internacional",
-          "opponent_abbreviation": "INT",
-          "location": "casa",
-          "difficulty": 0.2977
-        }
-      ],
-      "sos": 0.2977
-    },
-    {
-      "id": "6273",
-      "name": "Grêmio",
-      "abbreviation": "GRE",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
-      "played": 37,
-      "points": 41,
-      "overall_rate": 0.3694,
-      "venue": {
-        "home": {
-          "played": 18,
-          "points": 30,
-          "rate": 0.5151
-        },
-        "away": {
-          "played": 19,
-          "points": 11,
-          "rate": 0.2297
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841347",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "9169",
-          "opponent": "Mirassol",
-          "opponent_abbreviation": "MIR",
-          "location": "casa",
-          "difficulty": 0.2746
-        }
-      ],
-      "sos": 0.2746
-    },
-    {
-      "id": "3458",
-      "name": "Athletico Paranaense",
-      "abbreviation": "CAP",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3458.png",
-      "played": 37,
-      "points": 57,
-      "overall_rate": 0.5135,
-      "venue": {
-        "home": {
-          "played": 18,
-          "points": 35,
-          "rate": 0.6189
-        },
-        "away": {
-          "played": 19,
-          "points": 22,
-          "rate": 0.4125
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841338",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "2026",
-          "opponent": "São Paulo",
-          "opponent_abbreviation": "SAO",
-          "location": "casa",
-          "difficulty": 0.2534
-        }
-      ],
-      "sos": 0.2534
-    },
-    {
-      "id": "3454",
-      "name": "Vasco da Gama",
-      "abbreviation": "VAS",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3454.png",
-      "played": 37,
-      "points": 50,
-      "overall_rate": 0.4505,
-      "venue": {
-        "home": {
-          "played": 18,
-          "points": 30,
-          "rate": 0.5327
-        },
-        "away": {
-          "played": 19,
-          "points": 20,
-          "rate": 0.3716
-        }
-      },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841342",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "3457",
-          "opponent": "Vitória",
-          "opponent_abbreviation": "VIT",
-          "location": "casa",
-          "difficulty": 0.2166
-        }
-      ],
-      "sos": 0.2166
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
     },
     {
       "id": "819",
       "name": "Flamengo",
       "abbreviation": "FLA",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
-      "played": 37,
-      "points": 81,
-      "overall_rate": 0.7297,
+      "played": 38,
+      "points": 82,
+      "overall_rate": 0.7193,
       "venue": {
         "home": {
-          "played": 18,
-          "points": 45,
-          "rate": 0.8108
+          "played": 19,
+          "points": 46,
+          "rate": 0.7887
         },
         "away": {
           "played": 19,
           "points": 36,
-          "rate": 0.652
+          "rate": 0.6499
         }
       },
-      "remaining": 1,
-      "next_games": [
-        {
-          "id": "401841341",
-          "date": "2026-12-03T00:30:00Z",
-          "opponent_id": "9318",
-          "opponent": "Chapecoense",
-          "opponent_abbreviation": "CHA",
-          "location": "casa",
-          "difficulty": 0.1485
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "3445",
+      "name": "Fluminense",
+      "abbreviation": "FLU",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3445.png",
+      "played": 38,
+      "points": 63,
+      "overall_rate": 0.5526,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 42,
+          "rate": 0.6985
+        },
+        "away": {
+          "played": 19,
+          "points": 21,
+          "rate": 0.4068
         }
-      ],
-      "sos": 0.1485
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "6273",
+      "name": "Grêmio",
+      "abbreviation": "GRE",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
+      "played": 38,
+      "points": 44,
+      "overall_rate": 0.386,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 33,
+          "rate": 0.5387
+        },
+        "away": {
+          "played": 19,
+          "points": 11,
+          "rate": 0.2332
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "1936",
+      "name": "Internacional",
+      "abbreviation": "INT",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1936.png",
+      "played": 38,
+      "points": 41,
+      "overall_rate": 0.3596,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 26,
+          "rate": 0.436
+        },
+        "away": {
+          "played": 19,
+          "points": 15,
+          "rate": 0.2833
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "9169",
+      "name": "Mirassol",
+      "abbreviation": "MIR",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9169.png",
+      "played": 38,
+      "points": 44,
+      "overall_rate": 0.386,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 31,
+          "rate": 0.511
+        },
+        "away": {
+          "played": 19,
+          "points": 13,
+          "rate": 0.261
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "2029",
+      "name": "Palmeiras",
+      "abbreviation": "PAL",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
+      "played": 38,
+      "points": 75,
+      "overall_rate": 0.6579,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 44,
+          "rate": 0.7482
+        },
+        "away": {
+          "played": 19,
+          "points": 31,
+          "rate": 0.5676
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "6079",
+      "name": "Red Bull Bragantino",
+      "abbreviation": "BRA",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6079.png",
+      "played": 38,
+      "points": 53,
+      "overall_rate": 0.4649,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 36,
+          "rate": 0.5969
+        },
+        "away": {
+          "played": 19,
+          "points": 17,
+          "rate": 0.333
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "4936",
+      "name": "Remo",
+      "abbreviation": "REMO",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4936.png",
+      "played": 38,
+      "points": 32,
+      "overall_rate": 0.2807,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 22,
+          "rate": 0.364
+        },
+        "away": {
+          "played": 19,
+          "points": 10,
+          "rate": 0.1974
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "2674",
+      "name": "Santos",
+      "abbreviation": "SAN",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2674.png",
+      "played": 38,
+      "points": 56,
+      "overall_rate": 0.4912,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 28,
+          "rate": 0.4912
+        },
+        "away": {
+          "played": 19,
+          "points": 28,
+          "rate": 0.4912
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "2026",
+      "name": "São Paulo",
+      "abbreviation": "SAO",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
+      "played": 38,
+      "points": 49,
+      "overall_rate": 0.4298,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 37,
+          "rate": 0.6034
+        },
+        "away": {
+          "played": 19,
+          "points": 12,
+          "rate": 0.2562
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "3454",
+      "name": "Vasco da Gama",
+      "abbreviation": "VAS",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3454.png",
+      "played": 38,
+      "points": 53,
+      "overall_rate": 0.4649,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 33,
+          "rate": 0.5552
+        },
+        "away": {
+          "played": 19,
+          "points": 20,
+          "rate": 0.3746
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
+    },
+    {
+      "id": "3457",
+      "name": "Vitória",
+      "abbreviation": "VIT",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3457.png",
+      "played": 38,
+      "points": 44,
+      "overall_rate": 0.386,
+      "venue": {
+        "home": {
+          "played": 19,
+          "points": 35,
+          "rate": 0.5665
+        },
+        "away": {
+          "played": 19,
+          "points": 9,
+          "rate": 0.2054
+        }
+      },
+      "remaining": 0,
+      "next_games": [],
+      "sos": null
     }
   ]
 }
