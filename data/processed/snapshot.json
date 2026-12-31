@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-31T00:41:41.744852Z",
+  "updated_at": "2026-12-31T15:48:50.298897Z",
   "sources": {
     "standings": "https://site.api.espn.com/apis/v2/sports/soccer/bra.1/standings?season=2026",
     "schedule": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2026&limit=500"
