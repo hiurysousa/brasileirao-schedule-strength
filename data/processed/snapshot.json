@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updated_at": "2027-01-01T00:58:50.754018Z",
+  "updated_at": "2027-01-01T16:08:55.219480Z",
   "sources": {
     "standings": "https://site.api.espn.com/apis/v2/sports/soccer/bra.1/standings?season=2027",
     "schedule": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=2027&limit=500"
